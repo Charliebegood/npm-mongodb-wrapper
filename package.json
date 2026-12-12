@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/Charliebegood/npm-mongodb-wrapper#readme",
   "dependencies": {
-    "mongodb": "^3.5.4"
+    "mongodb": "^7.9.0"
   }
 }
